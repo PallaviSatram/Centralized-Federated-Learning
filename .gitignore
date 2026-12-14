@@ -1,0 +1,46 @@
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# MNIST dataset
+data/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Ray temporary files and results
+.ray/
+ray_results/
+
+# Python build artifacts
+build/
+dist/
+*.egg-info/
